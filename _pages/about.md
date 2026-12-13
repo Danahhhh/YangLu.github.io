@@ -120,27 +120,27 @@ redirect_from:
   <div class="paper-list">
     <a class="paper-row" href="https://doi.org/10.18653/2026.findings-emnlp.463">
       <span class="paper-row__year">2026</span>
-      <span class="paper-row__main"><strong>A Systematic Review of Analogy Generation and Evaluation: Methods, Metrics, and Challenges</strong><small>Findings of EMNLP 2026, 9710–9734 · Shutong Wu, Tianyu Zhang, Hecong Wang, <b>Yang Lu</b>, Jiankun Yang, Jiamu Tang, Zhen Bai</small></span>
+      <span class="paper-row__main"><strong>A Systematic Review of Analogy Generation and Evaluation: Methods, Metrics, and Challenges</strong><small><span class="paper-row__venue">Findings of EMNLP 2026 · 9710–9734</span><span class="paper-row__authors">Shutong Wu, Tianyu Zhang, Hecong Wang, <b>Yang Lu</b>, Jiankun Yang, Jiamu Tang, Zhen Bai</span></small></span>
       <span class="paper-row__arrow">DOI ↗</span>
     </a>
     <a class="paper-row" href="https://doi.org/10.1016/j.displa.2024.102790">
       <span class="paper-row__year">2024</span>
-      <span class="paper-row__main"><strong>Exploring Product Style Perception: A Comparative Eye-Tracking Analysis of Users Across Varying Levels of Self-Monitoring</strong><small>Displays 84, 102790 · Yao Wang, <b>Yang Lu</b>, Chengyi Shen, Shijian Luo, Longyu Zhang</small></span>
+      <span class="paper-row__main"><strong>Exploring Product Style Perception: A Comparative Eye-Tracking Analysis of Users Across Varying Levels of Self-Monitoring</strong><small><span class="paper-row__venue">Displays 84 · 102790</span><span class="paper-row__authors">Yao Wang, <b>Yang Lu</b>, Chengyi Shen, Shijian Luo, Longyu Zhang</span></small></span>
       <span class="paper-row__arrow">DOI ↗</span>
     </a>
     <a class="paper-row" href="https://doi.org/10.19554/j.cnki.1001-3563.2023.16.008">
       <span class="paper-row__year">2023</span>
-      <span class="paper-row__main"><strong>Intelligent Evaluation Method of Product Aesthetics Oriented to the User’s Emotional Experience</strong><small>Packaging Engineering 44(16), 67–78 · <b>Yang Lu</b>, Yue Wu, Changao Liu, Shijian Luo</small></span>
+      <span class="paper-row__main"><strong>Intelligent Evaluation Method of Product Aesthetics Oriented to the User’s Emotional Experience</strong><small><span class="paper-row__venue">Packaging Engineering 44(16) · 67–78</span><span class="paper-row__authors"><b>Yang Lu</b>, Yue Wu, Changao Liu, Shijian Luo</span></small></span>
       <span class="paper-row__arrow">DOI ↗</span>
     </a>
     <a class="paper-row" href="https://doi.org/10.1080/10447318.2022.2102600">
       <span class="paper-row__year">2023</span>
-      <span class="paper-row__main"><strong>RoamFab: A Design Tool for Reconfiguring Parameterized Mechanisms to 3D Models with Structural Optimization</strong><small>International Journal of Human–Computer Interaction 39(19), 3702–3716 · Shijian Luo, Zhitong Cui, Jiancheng Gu, Ting Chen, Chengyi Shen, <b>Yang Lu</b>, Yanan Wang, Preben Hansen</small></span>
+      <span class="paper-row__main"><strong>RoamFab: A Design Tool for Reconfiguring Parameterized Mechanisms to 3D Models with Structural Optimization</strong><small><span class="paper-row__venue">International Journal of Human–Computer Interaction 39(19) · 3702–3716</span><span class="paper-row__authors">Shijian Luo, Zhitong Cui, Jiancheng Gu, Ting Chen, Chengyi Shen, <b>Yang Lu</b>, Yanan Wang, Preben Hansen</span></small></span>
       <span class="paper-row__arrow">DOI ↗</span>
     </a>
     <a class="paper-row" href="https://doi.org/10.1007/978-3-031-26293-7_15">
       <span class="paper-row__year">2023</span>
-      <span class="paper-row__main"><strong>Style Image Harmonization via Global-Local Style Mutual Guided</strong><small>ACCV 2022, LNCS 13847, 238–254 · Yan Xiao, <b>Yang Lu</b>, Juncheng Shuai, Sanyuan Zhang</small></span>
+      <span class="paper-row__main"><strong>Style Image Harmonization via Global-Local Style Mutual Guided</strong><small><span class="paper-row__venue">Asian Conference on Computer Vision (ACCV 2022) · LNCS 13847, 238–254</span><span class="paper-row__authors">Yan Xiao, <b>Yang Lu</b>, Juncheng Shuai, Sanyuan Zhang</span></small></span>
       <span class="paper-row__arrow">DOI ↗</span>
     </a>
   </div>

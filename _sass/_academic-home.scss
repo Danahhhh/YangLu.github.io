@@ -190,6 +190,10 @@ body {
 .paper-row__year { color: var(--yl-blue-dark); font-size: 0.75rem; font-weight: 750; }
 .paper-row__main strong { display: block; font-family: Georgia, "Times New Roman", serif; font-size: 1.05rem; font-weight: 400; line-height: 1.35; }
 .paper-row__main small { display: block; margin-top: 0.45rem; color: var(--yl-muted); font-size: 0.7rem; line-height: 1.45; }
+.paper-row__main small span { display: block; }
+.paper-row__main small span + span { margin-top: 0.22rem; }
+.paper-row__venue { color: #46525e; font-weight: 700; }
+.paper-row__authors { color: var(--yl-muted); }
 .paper-row__main small b { color: var(--yl-ink); font-weight: 750; }
 .paper-row__arrow { color: var(--yl-blue-dark); font-size: 0.66rem; font-weight: 750; text-align: right; white-space: nowrap; }
 
