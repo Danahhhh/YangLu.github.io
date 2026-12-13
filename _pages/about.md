@@ -118,6 +118,11 @@ redirect_from:
   </div>
 
   <div class="paper-list">
+    <a class="paper-row" href="https://doi.org/10.18653/2026.findings-emnlp.463">
+      <span class="paper-row__year">2026</span>
+      <span class="paper-row__main"><strong>A Systematic Review of Analogy Generation and Evaluation: Methods, Metrics, and Challenges</strong><small>Findings of EMNLP 2026, 9710–9734 · Shutong Wu, Tianyu Zhang, Hecong Wang, <b>Yang Lu</b>, Jiankun Yang, Jiamu Tang, Zhen Bai</small></span>
+      <span class="paper-row__arrow">DOI ↗</span>
+    </a>
     <a class="paper-row" href="https://doi.org/10.1016/j.displa.2024.102790">
       <span class="paper-row__year">2024</span>
       <span class="paper-row__main"><strong>Exploring Product Style Perception: A Comparative Eye-Tracking Analysis of Users Across Varying Levels of Self-Monitoring</strong><small>Displays 84, 102790 · Yao Wang, <b>Yang Lu</b>, Chengyi Shen, Shijian Luo, Longyu Zhang</small></span>
