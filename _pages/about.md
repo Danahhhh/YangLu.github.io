@@ -40,10 +40,12 @@ redirect_from:
     <p class="section-kicker">NEWS</p>
     <h2 id="latest-news-title">Latest news</h2>
   </div>
-  <article class="latest-news__item">
-    <time datetime="2026-09-08">08 SEP 2026</time>
-    <p>I received an offer to join the National University of Singapore (NUS) as a Research Fellow and will soon join the Immersive Reality Lab.</p>
-  </article>
+  <div class="latest-news__feed" role="feed" aria-label="Latest news updates" tabindex="0">
+    <article class="latest-news__item">
+      <time datetime="2026-10-29">29 OCT 2026</time>
+      <p>I accepted an offer to join the National University of Singapore (NUS) as a Research Fellow and will work with Prof. Shaoyu Cai.</p>
+    </article>
+  </div>
 </section>
 
 <section class="intro-grid" aria-label="About Yang Lu">
