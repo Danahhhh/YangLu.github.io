@@ -128,11 +128,6 @@ redirect_from:
       <span class="paper-row__main"><strong>Exploring Product Style Perception: A Comparative Eye-Tracking Analysis of Users Across Varying Levels of Self-Monitoring</strong><small><span class="paper-row__venue">Displays 84 · 102790</span><span class="paper-row__authors">Yao Wang, <b>Yang Lu</b>, Chengyi Shen, Shijian Luo, Longyu Zhang</span></small></span>
       <span class="paper-row__arrow">DOI ↗</span>
     </a>
-    <a class="paper-row" href="https://doi.org/10.19554/j.cnki.1001-3563.2023.16.008">
-      <span class="paper-row__year">2023</span>
-      <span class="paper-row__main"><strong>Intelligent Evaluation Method of Product Aesthetics Oriented to the User’s Emotional Experience</strong><small><span class="paper-row__venue">Packaging Engineering 44(16) · 67–78</span><span class="paper-row__authors"><b>Yang Lu</b>, Yue Wu, Changao Liu, Shijian Luo</span></small></span>
-      <span class="paper-row__arrow">DOI ↗</span>
-    </a>
     <a class="paper-row" href="https://doi.org/10.1080/10447318.2022.2102600">
       <span class="paper-row__year">2023</span>
       <span class="paper-row__main"><strong>RoamFab: A Design Tool for Reconfiguring Parameterized Mechanisms to 3D Models with Structural Optimization</strong><small><span class="paper-row__venue">International Journal of Human–Computer Interaction 39(19) · 3702–3716</span><span class="paper-row__authors">Shijian Luo, Zhitong Cui, Jiancheng Gu, Ting Chen, Chengyi Shen, <b>Yang Lu</b>, Yanan Wang, Preben Hansen</span></small></span>
